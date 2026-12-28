@@ -9,6 +9,6 @@ Bloom is a desktop companion that reimagines how you interact with Windows. It m
   </a>
 </p>
 
-The island, the dock, window names, app groups, the menu bar and the themes in under two minutes, narrated in Portuguese. [Download the video](docs/video/bloom-demo.mp4).
+The island, the dock, window names, app groups, the desktop with and without the menu bar, and the themes in under two minutes, narrated in Portuguese. [Download the video](docs/video/bloom-demo.mp4).
 
 **[Download Bloom](https://github.com/Bobzerabs/RELEASES_BOB/releases/latest)** for Windows 10 and 11.
